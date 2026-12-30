@@ -1,4 +1,5 @@
-# FM-1-P6-Controller
+FM-1-P6-Controller (P6-Display)
+
 This firmware is based on fm1-base (template), modified into P6-Display — a real-time visual monitor and MIDI controller companion for the Roland P-6 Creative Sampler.
 
 Features
@@ -17,6 +18,9 @@ In your P-6 menu ([SHIFT] + [OCT+]):
 • SYnC: Int (or Auto)
 • Pads Channel: 11 | Granular Channel: 4
 
+Support
+
+P6-Display is free and open-source under MPL-2.0. If you enjoy using it and want to support future FM-1 firmwares
+
 DONATE/Paypal 
-[![Donate via PayPal](https://shields.io)](https://paypal.me/r4ph6x)
-custom: ["https://paypal.me"]
+[![Donate with PayPal](https://shields.io)](https://paypal.me)
