@@ -26,4 +26,3 @@ DONATE/Paypal
 <a href="https://paypal.com">
   <img src="paypal.png" alt="Donate with PayPal" width="160">
 </a>
-![paypal](https://github.com/user-attachments/assets/7077e758-b626-4a1b-a048-30acc27b6a49)
