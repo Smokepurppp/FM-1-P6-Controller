@@ -18,6 +18,8 @@ In your P-6 menu ([SHIFT] + [OCT+]):
 • SYnC: Int (or Auto)
 • Pads Channel: 11 | Granular Channel: 4
 
+
+
 Support
 
 P6-Display is free and open-source under MPL-2.0. If you enjoy using it and want to support future FM-1 firmwares
