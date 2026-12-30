@@ -26,5 +26,5 @@ DONATE/Paypal
 [![Donate with PayPal](https://shields.io)](https://paypal.me/r4ph6x)
 
 <a href="https://paypal.com">
-  <img src="https://paypalobjects.com" alt="Donate with PayPal" />
+  <img src="paypal.png" alt="Donate with PayPal" width="160">
 </a>
