@@ -1,0 +1,20 @@
+# Build settings for Roland AIRA Compact P-6 controller firmware (tools/build.py)
+name = "P6-CTL"
+id_prefix = "FM-1_11"
+usb_manufacturer = "fm1-base"
+usb_product = "P6-CTL FM-1"
+o2 = []
+words = "words.tsv"
+ble = true
+ble_central = true
+companion = true
+tagline = "External dark-mode display and MIDI controller for Roland AIRA Compact P-6"
+repo = "https://github.com/tidelands/fm1-base"
+licence = "MPL-2.0"
+credits = ""
+author = "Custom FM-1 Firmware"
+description = "High-contrast dark-mode external screen and 4-knob MIDI controller for the Roland AIRA Compact P-6 with real-time 16-step MIDI clock visualizer, BPM readout, and all 40 P-6 CCs."
+tags = ["utility"]
+install = "https://tidelands.github.io/fm1-base/install/"
+site = "https://tidelands.github.io/fm1-base/"
+screenshot = "docs/img/screen-playing.png"
