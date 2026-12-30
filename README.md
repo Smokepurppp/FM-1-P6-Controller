@@ -16,3 +16,7 @@ In your P-6 menu ([SHIFT] + [OCT+]):
 • A.Lnk (AIRA Link): OFF
 • SYnC: Int (or Auto)
 • Pads Channel: 11 | Granular Channel: 4
+
+DONATE/Paypal 
+[![Donate via PayPal](https://shields.io)](https://paypal.me/r4ph6x)
+custom: ["https://paypal.me"]
