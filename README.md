@@ -21,8 +21,8 @@ In your P-6 menu ([SHIFT] + [OCT+]):
 Support
 
 P6-Display is free and open-source under MPL-2.0. If you enjoy using it and want to support future FM-1 firmwares
-
 DONATE/Paypal 
+
 <a href="[https://paypal.me](https://paypal.me/r4ph6x)">
   <img src="./paypal.svg" alt="Donate with PayPal" width="160">
 </a>
