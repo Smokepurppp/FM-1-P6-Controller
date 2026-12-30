@@ -24,4 +24,4 @@ P6-Display is free and open-source under MPL-2.0. If you enjoy using it and want
 
 DONATE/Paypal 
 [![Donate with PayPal](https://shields.io)](https://paypal.me/r4ph6x)
-
+python3 -c 'u="https://shields.io"; p="https://paypal.me"; s=f"[![Donate with PayPal]({u})]({p})"; print(s)' | tee /dev/tty | clip.exe
