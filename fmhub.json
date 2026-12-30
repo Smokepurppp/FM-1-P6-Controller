@@ -1,0 +1,7 @@
+{
+  "name": "P6-Controller",
+  "summary": "Real-time Roland P-6 visual monitor, spectral visualizer, bank tracker (A-H) and granular CC display.",
+  "kind": "tool",
+  "color": "#38E5B8",
+  "device": "fm1"
+}
